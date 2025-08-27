@@ -1,0 +1,19 @@
+# Ignorer les fichiers temporaires
+*.log
+*.tmp
+errors_log.txt
+
+
+# Ignorer les fichiers Python
+__pycache__/
+*.py[cod]
+
+# Ignorer les environnements virtuels
+env/
+
+# Ignorer les gros fichiers de données
+assets/*
+
+# Ignorer les fichiers de sortie
+domain_log.csv
+
